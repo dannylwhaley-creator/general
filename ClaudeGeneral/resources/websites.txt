@@ -1,0 +1,4 @@
+https://degreeless.design/
+
+https://lawsofux.com/
+https://github.com/Bloodshed-Rain/TheMAGI  (open-source Melee replay stats + AI coaching app; reference for Slippi work)
